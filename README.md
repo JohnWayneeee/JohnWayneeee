@@ -5,9 +5,9 @@
 **Free, open-source tools for people who work with AI agents.**
 
 [![Telegram](https://img.shields.io/badge/Telegram-channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+ZCpjXUsAZC5lYzEy)
-[![Threads](https://img.shields.io/badge/Threads-@ghost.wayne-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@ghost.wayne)
-[![Instagram](https://img.shields.io/badge/Instagram-ghost.wayne-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ghost.wayne)
-[![X](https://img.shields.io/badge/X-@GhostWaynee-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/GhostWaynee)
+[![Threads](https://img.shields.io/badge/Threads-@iliakarpenko.ai-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@iliakarpenko.ai)
+[![Instagram](https://img.shields.io/badge/Instagram-iliakarpenko.ai-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iliakarpenko.ai/)
+[![X](https://img.shields.io/badge/X-@iliakarpenkoai-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iliakarpenkoai)
 
 </div>
 
@@ -37,9 +37,8 @@ New free tools, the lead magnet bot and a weekly digest of AI tools from GitHub.
 ---
 
 ## Find me
-
-- 🧵 Threads: [@ghost.wayne](https://www.threads.com/@ghost.wayne)
-- 📸 Instagram: [@ghost.wayne](https://www.instagram.com/ghost.wayne)
-- 🐦 X: [@GhostWaynee](https://x.com/GhostWaynee)
+- 🧵 Threads: [@iliakarpenko.ai](https://www.threads.com/@iliakarpenko.ai)
+- 📸 Instagram: [@iliakarpenko.ai](https://www.instagram.com/iliakarpenko.ai/)
+- 🐦 X: [@iliakarpenkoai](https://x.com/iliakarpenkoai)
 - ✍️ Medium: [@ghost.waynee](https://medium.com/@ghost.waynee)
 - 💻 dev.to: [ghost_wayne](https://dev.to/ghost_wayne)
